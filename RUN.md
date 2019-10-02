@@ -24,8 +24,18 @@ We’re going to install Docker Compose using PIP instead of the pre-compiled bi
 
 git clone https://github.com/IslamAlam/jupyter-docker-compose.git
 
-mkdir -p /home/ubuntu/data/jupyter/notebooks 
+mkdir -p /home/ubuntu/data/jupyter/notebooks
 mkdir -p /home/ubuntu/data/jupyter/datasets
 mkdir -p /home/ubuntu/data/jupyter/python_modules
 
 sudo chown -R 1000 /home/ubuntu/data/
+
+cd jupyter-docker-compose/
+cd certs/
+bash gen_key.sh
+
+cd ..
+
+chmod +x build.sh
+
+
