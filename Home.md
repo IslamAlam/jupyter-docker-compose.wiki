@@ -11,6 +11,8 @@ https://www.tensorflow.org/tensorboard/r2/tensorboard_in_notebooks
 https://askubuntu.com/questions/73160/how-do-i-find-the-amount-of-free-space-on-my-hard-drive
 
 
+https://www.tensorflow.org/api_docs/python/tf/test/gpu_device_name
+
 
 Baobab is also called `Disk Usage Analyzer` on Ubuntu.
 
