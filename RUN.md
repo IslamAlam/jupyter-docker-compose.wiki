@@ -22,3 +22,10 @@ We’re going to install Docker Compose using PIP instead of the pre-compiled bi
     # You should get back your Docker Compose version.
     docker-compose --version
 
+git clone https://github.com/IslamAlam/jupyter-docker-compose.git
+
+mkdir -p /home/ubuntu/data/jupyter/notebooks 
+mkdir -p /home/ubuntu/data/jupyter/datasets
+mkdir -p /home/ubuntu/data/jupyter/python_modules
+
+sudo chown -R 1000 /home/ubuntu/data/
